@@ -7,10 +7,6 @@ Set Height 680
 Set Padding 20
 Set Theme "Catppuccin Mocha"
 
-Type "cd project-name"
-Enter
-Sleep 1s
-
 Type "source .venv/bin/activate"
 Enter
 Sleep 1s
